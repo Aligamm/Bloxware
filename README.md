@@ -1,4 +1,4 @@
-# Bloxware
+# Bloxware [BETA]
 
 Blox Fruits script for **LinusWare** on Linux. Runs in LinusWare's external Luau VM — no executor injection, everything goes through the `lw` API.
 
